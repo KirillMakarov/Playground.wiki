@@ -30,6 +30,14 @@ bindClass<MyFeature>(MyFeature::class).singletonInScope()
 
 # Using bind on classes without interfaces if we want scope
 
+in library module
+
+```
+// we cannot use scope annotation because we want to use it in different scopes
+class MyFeature @Inject constructor(/*...*/) {
+}
+```
+
 Dagger
 ```
     @MyScope
